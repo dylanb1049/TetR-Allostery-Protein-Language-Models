@@ -1,0 +1,134 @@
+position,model,n_pairs,concordance
+9,ESM2 raw,6,1.0
+9,ProteinMPNN raw,6,1.0
+9,Pointwise scores + chemistry,6,1.0
+9,Pointwise mixed sites only,6,1.0
+9,Pairwise chemistry,6,1.0
+9,Pairwise pretrained scores,6,1.0
+9,Pairwise scores + chemistry,6,1.0
+12,ESM2 raw,1,1.0
+12,ProteinMPNN raw,1,1.0
+12,Pointwise scores + chemistry,1,1.0
+12,Pointwise mixed sites only,1,1.0
+12,Pairwise chemistry,1,1.0
+12,Pairwise pretrained scores,1,1.0
+12,Pairwise scores + chemistry,1,1.0
+13,ESM2 raw,7,1.0
+13,ProteinMPNN raw,7,1.0
+13,Pointwise scores + chemistry,7,1.0
+13,Pointwise mixed sites only,7,1.0
+13,Pairwise chemistry,7,0.8571428571428571
+13,Pairwise pretrained scores,7,1.0
+13,Pairwise scores + chemistry,7,1.0
+22,ESM2 raw,4,1.0
+22,ProteinMPNN raw,4,1.0
+22,Pointwise scores + chemistry,4,1.0
+22,Pointwise mixed sites only,4,1.0
+22,Pairwise chemistry,4,1.0
+22,Pairwise pretrained scores,4,1.0
+22,Pairwise scores + chemistry,4,1.0
+37,ESM2 raw,2,0.5
+37,ProteinMPNN raw,2,0.0
+37,Pointwise scores + chemistry,2,0.5
+37,Pointwise mixed sites only,2,0.0
+37,Pairwise chemistry,2,0.0
+37,Pairwise pretrained scores,2,0.0
+37,Pairwise scores + chemistry,2,0.5
+53,ESM2 raw,9,1.0
+53,ProteinMPNN raw,9,1.0
+53,Pointwise scores + chemistry,9,1.0
+53,Pointwise mixed sites only,9,0.7777777777777778
+53,Pairwise chemistry,9,0.3333333333333333
+53,Pairwise pretrained scores,9,1.0
+53,Pairwise scores + chemistry,9,0.8888888888888888
+56,ESM2 raw,3,0.3333333333333333
+56,ProteinMPNN raw,3,0.3333333333333333
+56,Pointwise scores + chemistry,3,0.3333333333333333
+56,Pointwise mixed sites only,3,0.6666666666666666
+56,Pairwise chemistry,3,1.0
+56,Pairwise pretrained scores,3,0.3333333333333333
+56,Pairwise scores + chemistry,3,0.3333333333333333
+62,ESM2 raw,1,1.0
+62,ProteinMPNN raw,1,1.0
+62,Pointwise scores + chemistry,1,1.0
+62,Pointwise mixed sites only,1,1.0
+62,Pairwise chemistry,1,1.0
+62,Pairwise pretrained scores,1,1.0
+62,Pairwise scores + chemistry,1,1.0
+85,ESM2 raw,2,1.0
+85,ProteinMPNN raw,2,1.0
+85,Pointwise scores + chemistry,2,0.5
+85,Pointwise mixed sites only,2,0.0
+85,Pairwise chemistry,2,0.0
+85,Pairwise pretrained scores,2,1.0
+85,Pairwise scores + chemistry,2,0.0
+89,ESM2 raw,6,1.0
+89,ProteinMPNN raw,6,0.5
+89,Pointwise scores + chemistry,6,1.0
+89,Pointwise mixed sites only,6,0.0
+89,Pairwise chemistry,6,0.0
+89,Pairwise pretrained scores,6,0.8333333333333334
+89,Pairwise scores + chemistry,6,0.0
+90,ESM2 raw,1,1.0
+90,ProteinMPNN raw,1,0.0
+90,Pointwise scores + chemistry,1,1.0
+90,Pointwise mixed sites only,1,0.0
+90,Pairwise chemistry,1,0.0
+90,Pairwise pretrained scores,1,1.0
+90,Pairwise scores + chemistry,1,0.0
+93,ESM2 raw,2,0.5
+93,ProteinMPNN raw,2,1.0
+93,Pointwise scores + chemistry,2,1.0
+93,Pointwise mixed sites only,2,1.0
+93,Pairwise chemistry,2,1.0
+93,Pairwise pretrained scores,2,1.0
+93,Pairwise scores + chemistry,2,1.0
+94,ESM2 raw,12,0.5
+94,ProteinMPNN raw,12,1.0
+94,Pointwise scores + chemistry,12,0.5
+94,Pointwise mixed sites only,12,0.75
+94,Pairwise chemistry,12,0.9166666666666666
+94,Pairwise pretrained scores,12,0.75
+94,Pairwise scores + chemistry,12,0.6666666666666666
+95,ESM2 raw,8,0.75
+95,ProteinMPNN raw,8,1.0
+95,Pointwise scores + chemistry,8,1.0
+95,Pointwise mixed sites only,8,1.0
+95,Pairwise chemistry,8,0.75
+95,Pairwise pretrained scores,8,1.0
+95,Pairwise scores + chemistry,8,1.0
+98,ESM2 raw,3,1.0
+98,ProteinMPNN raw,3,0.0
+98,Pointwise scores + chemistry,3,1.0
+98,Pointwise mixed sites only,3,0.3333333333333333
+98,Pairwise chemistry,3,0.6666666666666666
+98,Pairwise pretrained scores,3,0.3333333333333333
+98,Pairwise scores + chemistry,3,1.0
+100,ESM2 raw,22,1.0
+100,ProteinMPNN raw,22,0.9090909090909091
+100,Pointwise scores + chemistry,22,1.0
+100,Pointwise mixed sites only,22,1.0
+100,Pairwise chemistry,22,0.8636363636363636
+100,Pairwise pretrained scores,22,1.0
+100,Pairwise scores + chemistry,22,1.0
+101,ESM2 raw,2,0.5
+101,ProteinMPNN raw,2,0.5
+101,Pointwise scores + chemistry,2,1.0
+101,Pointwise mixed sites only,2,1.0
+101,Pairwise chemistry,2,1.0
+101,Pairwise pretrained scores,2,0.5
+101,Pairwise scores + chemistry,2,1.0
+113,ESM2 raw,4,1.0
+113,ProteinMPNN raw,4,1.0
+113,Pointwise scores + chemistry,4,1.0
+113,Pointwise mixed sites only,4,1.0
+113,Pairwise chemistry,4,1.0
+113,Pairwise pretrained scores,4,1.0
+113,Pairwise scores + chemistry,4,1.0
+192,ESM2 raw,1,1.0
+192,ProteinMPNN raw,1,1.0
+192,Pointwise scores + chemistry,1,1.0
+192,Pointwise mixed sites only,1,1.0
+192,Pairwise chemistry,1,1.0
+192,Pairwise pretrained scores,1,1.0
+192,Pairwise scores + chemistry,1,1.0
